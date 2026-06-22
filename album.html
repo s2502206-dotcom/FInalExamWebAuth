@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Caesar Albums</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: navy;
+    }
+
+    header{
+        width: 100%;
+        height: 42px;
+        background: #f3f3f3;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 60px;
+    }
+
+    .header-color{
+        font-family: Georgia, serif;
+        font-size: 18px;
+        font-weight: normal;
+        color: #222;
+    }
+
+    nav ul{
+        display: flex;
+        list-style: none;
+        gap: 25px;
+    }
+
+    nav ul li a{
+        text-decoration: none;
+        color: navy;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    nav ul li a:hover{
+        color: navy;
+        text-decoration: underline;
+    }
+
+    nav ul li:active{
+        text-decoration: underline;
+        text-decoration-color: navy;
+    }
+
+
+    .container{
+        width: 100%;
+        padding: 25px 70px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 60px;
+    }
+
+        /* ======================
+           LEFT SIDE
+        ====================== */
+
+        .MainImage-section{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .MainImage-section img{
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .about-btn{
+            margin-top: 12px;
+            text-decoration: none;
+            color: white;
+            background: #5865f2;
+            padding: 10px 35px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* ======================
+           RIGHT SIDE
+        ====================== */
+
+        .albums-section{
+            text-align: center;
+        }
+
+        .albums-section h1{
+            color: white;
+            font-size: 60px;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .album-grid{
+            display: grid;
+            grid-template-columns: repeat(2, 160px);
+            gap: 35px 40px;
+            justify-content: center;
+        }
+
+        .album{
+            text-align: center;
+        }
+
+        .album img{
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .album p{
+            color: white;
+            font-size: 16px;
+            margin-top: 8px;
+        }
+        
+        .album p:hover{
+            color: white;
+            text-decoration: underline;
+        }
+        .album p:active{
+            text-decoration: underline;
+            text-decoration-color: white;
+        }
+        .about-btn:hover{
+            color: white;
+            text-decoration: underline;
+        }
+        .about-btn:active{
+            text-decoration: white;
+            text-decoration-color: white;
+        }
+        /* ======================
+           RESPONSIVE
+        ====================== */
+
+        @media (max-width: 1000px){
+
+            .container{
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .albums-section h1{
+                font-size: 45px;
+            }
+
+            .album-grid{
+                grid-template-columns: repeat(2, 140px);
+            }
+
+            .album img{
+                width: 140px;
+                height: 140px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-color">Daniel Caesar</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="album.html">Album</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="MainImage-section">
+        <img src="danielcaesarAlbum.png" alt="Daniel Caesar">
+
+        <a href="about.html" class="about-btn">About</a>
+    </div>
+
+    <div class="albums-section">
+
+        <h1>ALBUMS</h1>
+
+        <div class="album-grid">
+
+            <div class="album">
+                <img src="freudiancover.jpg" alt="Freudian">
+                <p>Freudian</p>
+            </div>
+
+            <div class="album">
+                <img src="casestudy01cover.png" alt="Case Study 01">
+                <p>Case Study 01</p>
+            </div>
+
+            <div class="album">
+                <img src="neverenoughcover.jpg" alt="Never Enough">
+                <p>Never Enough</p>
+            </div>
+
+            <div class="album">
+                <img src="sonofspergycover.jpg" alt="Son of Spergy">
+                <p>Son of Spergy</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
